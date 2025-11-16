@@ -1,0 +1,26 @@
+{
+  "name": "toon",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "TOON",
+    "LLM",
+    "JSON",
+    "Serialization"
+  ],
+  "homepage": "https://github.com/msgtobala/toon#readme",
+  "bugs": {
+    "url": "https://github.com/msgtobala/toon/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/msgtobala/toon.git"
+  },
+  "license": "ISC",
+  "author": "Balaji Venkatraman S",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
