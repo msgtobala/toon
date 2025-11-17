@@ -1,0 +1,19 @@
+{
+  "description": "Edge cases - empty, null, special values",
+  "emptyObject": {},
+  "emptyArray": [],
+  "nullValue": null,
+  "booleanValues": [true, false],
+  "zeroValues": [0, 0.0, -0],
+  "specialStrings": [
+    "string with, commas",
+    "string with spaces",
+    "string\nwith\nnewlines",
+    "string\twith\ttabs",
+    "quoted \"string\"",
+    "single'quotes"
+  ],
+  "numbers": [0, -0, 0.0, 123, -456, 789.012, 1e10, -1e-5],
+  "mixedNulls": [null, "text", null, 42, null]
+}
+

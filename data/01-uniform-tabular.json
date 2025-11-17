@@ -1,0 +1,51 @@
+{
+  "description": "Perfect uniform tabular data - TOON's sweet spot",
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "price": 29.99,
+      "stock": 150,
+      "category": "Electronics",
+      "rating": 4.5,
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "price": 89.99,
+      "stock": 75,
+      "category": "Electronics",
+      "rating": 4.8,
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "name": "USB-C Cable",
+      "price": 12.99,
+      "stock": 300,
+      "category": "Accessories",
+      "rating": 4.2,
+      "inStock": true
+    },
+    {
+      "id": 4,
+      "name": "Laptop Stand",
+      "price": 45.00,
+      "stock": 50,
+      "category": "Accessories",
+      "rating": 4.6,
+      "inStock": true
+    },
+    {
+      "id": 5,
+      "name": "Monitor Stand",
+      "price": 65.50,
+      "stock": 30,
+      "category": "Accessories",
+      "rating": 4.7,
+      "inStock": false
+    }
+  ]
+}
+

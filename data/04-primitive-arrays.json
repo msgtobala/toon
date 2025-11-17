@@ -1,0 +1,9 @@
+{
+  "description": "Simple primitive arrays",
+  "tags": ["javascript", "nodejs", "typescript", "web", "development"],
+  "numbers": [1, 2, 3, 5, 8, 13, 21, 34],
+  "booleans": [true, false, true, true, false],
+  "mixedPrimitives": ["text", 123, true, null, "more text", 456, false],
+  "emptyArray": []
+}
+

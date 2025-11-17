@@ -1,0 +1,42 @@
+{
+  "description": "Complex mixed structure combining all types",
+  "metadata": {
+    "version": "1.0",
+    "created": "2025-01-20",
+    "author": "Test Suite"
+  },
+  "users": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "active": true,
+      "roles": ["admin", "user"],
+      "preferences": {
+        "theme": "dark",
+        "notifications": true
+      }
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "active": true,
+      "roles": ["user"],
+      "preferences": {
+        "theme": "light",
+        "notifications": false
+      }
+    }
+  ],
+  "tags": ["important", "urgent", "review"],
+  "settings": {
+    "app": {
+      "features": {
+        "enabled": true,
+        "beta": false
+      }
+    }
+  }
+}
+

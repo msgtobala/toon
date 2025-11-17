@@ -1,0 +1,71 @@
+{
+  "description": "E-commerce style uniform tabular data",
+  "products": [
+    {
+      "sku": "PROD-001",
+      "title": "Premium Headphones",
+      "price": 199.99,
+      "currency": "USD",
+      "stock": 25,
+      "category": "Electronics",
+      "brand": "AudioTech",
+      "rating": 4.7,
+      "reviews": 342,
+      "shippingWeight": 0.5,
+      "dimensions": "20x15x8"
+    },
+    {
+      "sku": "PROD-002",
+      "title": "Smart Watch",
+      "price": 299.99,
+      "currency": "USD",
+      "stock": 18,
+      "category": "Wearables",
+      "brand": "TechWear",
+      "rating": 4.5,
+      "reviews": 189,
+      "shippingWeight": 0.3,
+      "dimensions": "4x4x1"
+    },
+    {
+      "sku": "PROD-003",
+      "title": "Wireless Charger",
+      "price": 39.99,
+      "currency": "USD",
+      "stock": 100,
+      "category": "Accessories",
+      "brand": "ChargePro",
+      "rating": 4.3,
+      "reviews": 567,
+      "shippingWeight": 0.2,
+      "dimensions": "10x10x1"
+    },
+    {
+      "sku": "PROD-004",
+      "title": "Laptop Backpack",
+      "price": 79.99,
+      "currency": "USD",
+      "stock": 45,
+      "category": "Bags",
+      "brand": "TravelGear",
+      "rating": 4.6,
+      "reviews": 234,
+      "shippingWeight": 1.2,
+      "dimensions": "45x30x15"
+    },
+    {
+      "sku": "PROD-005",
+      "title": "USB Hub",
+      "price": 24.99,
+      "currency": "USD",
+      "stock": 200,
+      "category": "Accessories",
+      "brand": "ConnectTech",
+      "rating": 4.4,
+      "reviews": 891,
+      "shippingWeight": 0.1,
+      "dimensions": "12x8x2"
+    }
+  ]
+}
+

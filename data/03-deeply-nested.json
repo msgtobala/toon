@@ -1,0 +1,40 @@
+{
+  "description": "Deeply nested structure - JSON might be more efficient here",
+  "company": {
+    "name": "TechCorp",
+    "departments": {
+      "engineering": {
+        "teams": {
+          "backend": {
+            "members": [
+              {
+                "id": 1,
+                "name": "Alice",
+                "role": "Senior Engineer",
+                "skills": {
+                  "languages": ["JavaScript", "Python"],
+                  "frameworks": {
+                    "backend": ["Express", "Django"],
+                    "frontend": ["React"]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "config": {
+      "settings": {
+        "app": {
+          "features": {
+            "enabled": {
+              "feature1": true,
+              "feature2": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

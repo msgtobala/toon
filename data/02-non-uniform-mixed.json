@@ -1,0 +1,21 @@
+{
+  "description": "Non-uniform mixed arrays - different structures per item",
+  "items": [
+    "simple string",
+    {
+      "type": "object",
+      "id": 1,
+      "nested": {
+        "value": "deep"
+      }
+    },
+    42,
+    true,
+    ["nested", "array"],
+    {
+      "different": "structure",
+      "count": 5
+    },
+    null
+  ]
+}
